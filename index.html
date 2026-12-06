@@ -892,6 +892,9 @@
     .xx-note{grid-column:1/-1;font-size:11px;color:var(--faint);line-height:1.7;margin-top:-4px}
     @media (hover:hover){.xx-shot:hover{border-color:var(--border);transform:translateY(-3px)}}
     @media (max-width:760px){.xx-shots{grid-template-columns:1fr 1fr}}
+    a.article-card{text-decoration:none;color:inherit;cursor:pointer}
+    .ac-go{font-size:12px;font-weight:600;color:var(--gold-lt);opacity:.7;transition:opacity .25s,transform .4s var(--ease)}
+    a.article-card:hover .ac-go{opacity:1;transform:translateX(4px)}
     .proj-grid{gap:18px}
     .proj-card{padding:30px;border-radius:16px;display:flex;flex-direction:column}
     .proj-card .metrics{margin-top:auto;padding-top:18px}
@@ -1495,7 +1498,7 @@
       <div class="sec-hd"><span class="eyebrow">公众号 · 代表文章</span></div>
       <div class="article-list">
 
-        <div class="article-card">
+        <a class="article-card" href="articles/good-product.html">
           <span class="ac-idx">01</span>
           <div class="ac-meta">
             <span class="ac-tag">产品思维</span>
@@ -1503,9 +1506,10 @@
           </div>
           <h4>好产品与坏产品：短期爽感，还是长期选择权</h4>
           <p>从一张机票开始，重新思考了什么是好产品。好的产品节约你的时间、塑造价值观、让你有更多选择；坏的产品消磨时间、利用人性，让你在不知不觉中把选择权交出去。</p>
-        </div>
+          <span class="ac-go">阅读全文 →</span>
+        </a>
 
-        <div class="article-card">
+        <a class="article-card" href="articles/others-vs-you.html">
           <span class="ac-idx">02</span>
           <div class="ac-meta">
             <span class="ac-tag">成长认知</span>
@@ -1513,9 +1517,10 @@
           </div>
           <h4>别人是别人，你是你：我如何用产品思维对抗成长焦虑</h4>
           <p>用产品经理的视角重构成长焦虑——你不是在"落后"，你是在用别人的 KPI 衡量自己的 roadmap。</p>
-        </div>
+          <span class="ac-go">阅读全文 →</span>
+        </a>
 
-        <div class="article-card">
+        <a class="article-card" href="articles/3l-model.html">
           <span class="ac-idx">03</span>
           <div class="ac-meta">
             <span class="ac-tag">原创框架</span>
@@ -1523,9 +1528,10 @@
           </div>
           <h4>3L 模型：用"用户生活—企业基础—技术底座"三维视角评价大厂</h4>
           <p>自创评价大厂的三维分析框架：L1 用户生活（产品触达用户的方式）/ L2 企业基础（商业模式与壁垒）/ L3 技术底座（核心技术能力）。用框架代替直觉判断。</p>
-        </div>
+          <span class="ac-go">阅读全文 →</span>
+        </a>
 
-        <div class="article-card">
+        <a class="article-card" href="articles/upward-networking.html">
           <span class="ac-idx">04</span>
           <div class="ac-meta">
             <span class="ac-tag">人际关系</span>
@@ -1533,7 +1539,8 @@
           </div>
           <h4>向上社交：构建高效人际关系的艺术</h4>
           <p>不是教你如何"交换利益"，而是如何在真实的人际关系里保持主体性——你选择链接的人，决定你能看到的世界边界。</p>
-        </div>
+          <span class="ac-go">阅读全文 →</span>
+        </a>
 
       </div>
     </div>
@@ -1651,6 +1658,12 @@
   document.addEventListener('keydown', e => {
     if (e.key === 'ArrowRight' && cur < pages.length - 1) go(cur + 1);
     if (e.key === 'ArrowLeft'  && cur > 0) go(cur - 1);
+  });
+
+  /* 文章页「返回创作」：#p2–#p5 直达对应 tab */
+  window.addEventListener('load', () => {
+    const m = location.hash.match(/^#p([2-5])$/);
+    if (m) go(+m[1] - 1);
   });
 
   document.addEventListener('click', e => {
