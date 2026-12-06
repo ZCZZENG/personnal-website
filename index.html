@@ -883,6 +883,15 @@
     .fs{background:var(--bg2);padding:22px 22px 20px}
     .fs .n{font-size:clamp(26px,2.6vw,34px);font-weight:800;letter-spacing:-.03em;color:var(--gold-lt);font-variant-numeric:tabular-nums;line-height:1.15}
     .fs .l{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.5}
+    .work-pg .feat-proj.fp-gap{margin-bottom:28px}
+    /* 西行：证据截图条（点击新开原图） */
+    .xx-shots{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding-top:8px}
+    .xx-shot{display:block;text-decoration:none;color:inherit;border:1px solid var(--border2);border-radius:10px;overflow:hidden;background:var(--bg3);transition:border-color .3s,transform .5s var(--ease)}
+    .xx-shot img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+    .xx-shot span{display:block;padding:8px 12px 10px;font-size:11px;color:var(--muted);letter-spacing:.04em}
+    .xx-note{grid-column:1/-1;font-size:11px;color:var(--faint);line-height:1.7;margin-top:-4px}
+    @media (hover:hover){.xx-shot:hover{border-color:var(--border);transform:translateY(-3px)}}
+    @media (max-width:760px){.xx-shots{grid-template-columns:1fr 1fr}}
     .proj-grid{gap:18px}
     .proj-card{padding:30px;border-radius:16px;display:flex;flex-direction:column}
     .proj-card .metrics{margin-top:auto;padding-top:18px}
@@ -1177,7 +1186,7 @@
       <p class="pg-lede">从 0 到 1 的产品、自动化工具与数据工程，每一项都附真实结果。</p>
     </header>
 
-    <div class="feat-proj">
+    <div class="feat-proj fp-gap">
       <div class="fp-main">
       <div class="proj-ey">Featured Project</div>
       <h3>毕业生去向分析系统</h3>
@@ -1196,6 +1205,35 @@
         <div class="fs"><div class="n" data-count>203 UV</div><div class="l">上线首月 · 复访 14.4%</div></div>
         <div class="fs"><div class="n" data-count>43%</div><div class="l">宣讲即时触达转化</div></div>
       </div>
+    </div>
+
+    <div class="feat-proj">
+      <div class="fp-main">
+      <div class="proj-ey">Featured Project</div>
+      <h3>《西行》Perilous Journey: Xixing</h3>
+      <div class="proj-role">独立设计与开发 · 2026.05 – 至今</div>
+      <p class="proj-desc">
+        一款中国背景的末日公路肉鸽叙事游戏：从江苏出发，沿公路向西抵达布达拉宫，全程约 3600 km、20 天。独立负责玩法与叙事设计、Godot 4 + GDScript 开发、地图与美术管线，以及宣传片、itch.io 页面与玩家社群的搭建。人物系统分「职业 → 特质 → 属性」三层，近 6 个月累计投入 700h+（含开发、叙事、美术、音效、宣发）。免费 Windows Demo 已公开，可直接试玩验证。
+      </p>
+      <div class="proj-links">
+        <a href="https://zczzeng.itch.io/perilous-journey-xixing" target="_blank" rel="noopener" class="proj-link">↗ 免费 Demo（itch.io）</a>
+        <a href="https://youtu.be/vzO4TmUciq0" target="_blank" rel="noopener" class="proj-link">↗ 宣传片（YouTube）</a>
+        <a href="https://www.bilibili.com/video/BV1Bk4B6GEN9" target="_blank" rel="noopener" class="proj-link">↗ 宣传片（B 站）</a>
+      </div>
+      </div>
+      <div class="feat-stats">
+        <div class="fs"><div class="n" data-count>700h+</div><div class="l">近 6 个月累计投入</div></div>
+        <div class="fs"><div class="n" data-count>3600 km</div><div class="l">江苏 → 布达拉宫 · 20 天路线</div></div>
+        <div class="fs"><div class="n" data-count>3 层</div><div class="l">人物系统：职业 · 特质 · 属性</div></div>
+        <div class="fs"><div class="n">Demo</div><div class="l">Windows · itch.io 免费试玩</div></div>
+      </div>
+      <div class="xx-shots">
+        <a class="xx-shot" href="assets/xixing/overworld.jpg" target="_blank" rel="noopener"><img src="assets/xixing/overworld.jpg" alt="《西行》世界地图界面" loading="lazy"><span>世界地图 · 路线推进</span></a>
+        <a class="xx-shot" href="assets/xixing/combat.jpg" target="_blank" rel="noopener"><img src="assets/xixing/combat.jpg" alt="《西行》加油站街景战斗" loading="lazy"><span>据点街景 · 遭遇战</span></a>
+        <a class="xx-shot" href="assets/xixing/camp.jpg" target="_blank" rel="noopener"><img src="assets/xixing/camp.jpg" alt="《西行》营地场景" loading="lazy"><span>营地 · 队伍与补给</span></a>
+        <a class="xx-shot" href="assets/xixing/event.jpg" target="_blank" rel="noopener"><img src="assets/xixing/event.jpg" alt="《西行》事件抉择弹窗" loading="lazy"><span>事件抉择 · 三选一</span></a>
+      </div>
+      <div class="xx-note">以上为游戏内实机截图（英文界面），点击查看原图；游戏本体可在上方 Demo 链接自行试玩核实。</div>
     </div>
 
     <div class="sec-hd"><span class="eyebrow">More Projects · 更多项目</span></div>
